@@ -3,7 +3,9 @@ import time
 import requests
 from telebot import types
 
-token = "8681175631:AAEVl60dzsAoSFZOb0ytVg_gNTsKW01J0SA"
+# نجلب التوكن من المتغيرات التي وضعتها في الاستضافة
+token = os.environ.get("TELEGRAM_BOT_TOKEN")
+
 id = 609270531
 ch = "s_wiw"
 dv = "ess_9"
